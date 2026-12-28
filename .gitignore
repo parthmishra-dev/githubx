@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+uploads/
+temp/
+.myGit/
+npm-debug.log*
+
+dist/
+*.log

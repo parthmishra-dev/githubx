@@ -1,0 +1,105 @@
+/* deployment.css - Enterprise CI/CD Theme */
+
+.deployments-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.deployment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.deployment-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color, var(--border-default));
+  border-radius: 12px;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.deployment-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.dep-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: 0 0 8px currentColor;
+}
+
+.dep-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.dep-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.dep-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dep-time {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Terminal Modal */
+.terminal-modal {
+  max-width: 800px;
+  width: 90%;
+}
+
+.terminal-window {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  padding: 16px;
+  min-height: 300px;
+  max-height: 500px;
+  overflow-y: auto;
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e6edf3;
+  margin-top: 16px;
+}
+
+.terminal-line {
+  margin-bottom: 4px;
+}
+
+.terminal-prompt {
+  color: #2ea043;
+  margin-right: 8px;
+  font-weight: bold;
+}

@@ -1,0 +1,238 @@
+/* team.css - Premium Enterprise Theme */
+
+.team-container {
+  padding: 40px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--text-primary, #e1e4e8);
+  background: var(--bg-primary, var(--bg-primary));
+  min-height: calc(100vh - 70px);
+}
+
+.team-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border-color, var(--border-default));
+  padding-bottom: 24px;
+  position: relative;
+}
+
+.team-header::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 150px;
+  height: 2px;
+  background: linear-gradient(90deg, #f78166, #e34c26);
+  border-radius: 2px;
+}
+
+.team-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f78166 0%, #e34c26 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 800;
+  box-shadow: 0 4px 15px rgba(247, 129, 102, 0.4);
+}
+
+.team-info h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--text-primary), var(--text-muted));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+}
+
+.team-info p {
+  margin: 0;
+  color: var(--text-secondary, var(--text-muted));
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Glassmorphism Cards */
+.team-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color, var(--border-default));
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #f78166;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.team-card:hover {
+  border-color: #f78166;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), 0 0 15px rgba(247, 129, 102, 0.1);
+  cursor: pointer;
+}
+
+.team-card:hover::before {
+  opacity: 1;
+}
+
+.team-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f78166;
+}
+
+.team-card-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.team-card-stats {
+  font-size: 13px;
+  color: var(--text-muted);
+  background: var(--bg-input);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Team Members Grid */
+.team-members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.member-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.2s ease;
+}
+
+.member-card:hover {
+  border-color: var(--text-primary);
+  background: var(--bg-hover);
+}
+
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--border-default);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.member-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.member-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 15px;
+}
+
+.member-role {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+/* Settings Form */
+.team-settings-form {
+  max-width: 600px;
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color, var(--border-default));
+}
+
+.team-form-group {
+  margin-bottom: 24px;
+}
+
+.team-form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.team-form-group input, 
+.team-form-group textarea, 
+.team-form-group select {
+  width: 100%;
+  padding: 12px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.team-form-group input:focus, 
+.team-form-group textarea:focus {
+  outline: none;
+  border-color: #f78166;
+  box-shadow: 0 0 0 3px rgba(247, 129, 102, 0.3);
+}
+
+.danger-zone {
+  margin-top: 40px;
+  border: 1px solid #f85149;
+  border-radius: 12px;
+  padding: 24px;
+  background: rgba(248, 81, 73, 0.05);
+}
+
+.danger-zone h3 {
+  color: #f85149;
+  margin-top: 0;
+  margin-bottom: 8px;
+}

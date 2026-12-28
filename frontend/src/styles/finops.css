@@ -1,0 +1,134 @@
+/* finops.css */
+.finops-dashboard {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: var(--text-primary);
+}
+
+.finops-header {
+  margin-bottom: 24px;
+}
+
+.finops-header h1 {
+  font-size: 24px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.finops-header p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.finops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.finops-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.finops-card h2 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 12px;
+}
+
+.kpi-value {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.kpi-value.healthy {
+  color: #2ea043;
+}
+
+.kpi-value.warning {
+  color: #d29922;
+}
+
+.kpi-value.danger {
+  color: #f85149;
+}
+
+.kpi-label {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.cost-breakdown-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cost-breakdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--bg-primary);
+  border-radius: 6px;
+  border: 1px solid var(--border-default);
+}
+
+.cost-breakdown-item .service {
+  font-weight: 600;
+}
+
+.cost-breakdown-item .amount {
+  color: var(--primary);
+  font-family: 'Fira Code', monospace;
+}
+
+/* Trend Chart */
+.trend-chart-area {
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  padding-top: 20px;
+}
+
+.trend-bar {
+  flex: 1;
+  background: #d29922;
+  border-radius: 2px 2px 0 0;
+  min-height: 5px;
+  transition: height 0.3s ease;
+}
+
+.trend-bar:hover {
+  background: #e3b341;
+}
+
+.budget-progress {
+  width: 100%;
+  height: 8px;
+  background: var(--border-default);
+  border-radius: 4px;
+  margin-top: 16px;
+  overflow: hidden;
+}
+
+.budget-fill {
+  height: 100%;
+  background: #238636;
+}
+
+.budget-fill.warning {
+  background: #d29922;
+}
+
+.budget-fill.danger {
+  background: #f85149;
+}

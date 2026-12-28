@@ -1,0 +1,117 @@
+.heatmap,
+.contribution-map,
+.contribution-heatmap {
+  width: 100%;
+  padding: 18px;
+  overflow-x: auto;
+  background: rgba(2, 6, 23, 0.44);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+}
+
+.heatmap-cell,
+.contribution-cell,
+rect[data-level] {
+  rx: 3px;
+  transition: transform var(--transition-fast), filter var(--transition-fast), opacity var(--transition-fast);
+}
+
+.heatmap-cell:hover,
+.contribution-cell:hover,
+rect[data-level]:hover {
+  transform: scale(1.18);
+  filter: drop-shadow(0 0 8px rgba(34, 197, 94, 0.45));
+}
+
+.level-0,
+[data-level="0"] {
+  fill: var(--glass-bg-light);
+  background: var(--glass-bg-light);
+}
+
+.level-1,
+[data-level="1"] {
+  fill: rgba(34, 197, 94, 0.24);
+  background: rgba(34, 197, 94, 0.24);
+}
+
+.level-2,
+[data-level="2"] {
+  fill: rgba(34, 197, 94, 0.46);
+  background: rgba(34, 197, 94, 0.46);
+}
+
+.level-3,
+[data-level="3"] {
+  fill: rgba(34, 197, 94, 0.68);
+  background: rgba(34, 197, 94, 0.68);
+}
+
+.level-4,
+[data-level="4"] {
+  fill: #22c55e;
+  background: #22c55e;
+}
+
+/* ========================================= */
+/* HEATMAP WRAPPER & LEGEND STYLES */
+/* ========================================= */
+
+.heatmap-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.heatmap-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heatmap-top h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.heatmap-top span {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.heatmap-box {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 8px;
+}
+
+/* Fix SVG height and ensure last row is visible */
+.heatmap-box svg {
+  display: block;
+  min-height: 140px; 
+  padding-bottom: 4px;
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.heatmap-legend .box {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.heatmap-legend .lv0 { background: var(--bg-secondary); }
+.heatmap-legend .lv1 { background: #0e4429; }
+.heatmap-legend .lv2 { background: #006d32; }
+.heatmap-legend .lv3 { background: #26a641; }
+.heatmap-legend .lv4 { background: #39d353; }

@@ -1,0 +1,89 @@
+.skeleton-box,
+.skeleton-repo,
+.skeleton-profile,
+.skeleton-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--glass-bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.skeleton-box::after,
+.skeleton-repo::after,
+.skeleton-profile::after,
+.skeleton-card::after,
+.skeleton-title::after,
+.skeleton-desc::after,
+.skeleton-footer::after,
+.skeleton-avatar::after,
+.skeleton-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--border-default), transparent);
+  transform: translateX(-100%);
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+.skeleton-box {
+  min-height: 160px;
+}
+
+.skeleton-repo {
+  min-height: 170px;
+  padding: 22px;
+  display: grid;
+  gap: 14px;
+}
+
+.skeleton-title,
+.skeleton-desc,
+.skeleton-footer,
+.skeleton-avatar,
+.skeleton-line {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.075);
+  border-radius: var(--radius-sm);
+}
+
+.skeleton-title {
+  width: 42%;
+  height: 28px;
+}
+
+.skeleton-desc {
+  width: 78%;
+  height: 18px;
+}
+
+.skeleton-footer {
+  width: 56%;
+  height: 16px;
+  align-self: end;
+}
+
+.skeleton-profile {
+  min-height: 220px;
+  padding: 24px;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+
+.skeleton-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 28px;
+}
+
+.skeleton-line {
+  width: 70%;
+  height: 16px;
+}
+
+.skeleton-line.short {
+  width: 46%;
+}
