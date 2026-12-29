@@ -9,7 +9,7 @@
     "dev": "node server.js start",
     "start": "node server.js start",
     "server": "nodemon server.js start",
-    "test":"jest--runInBand"
+    "test":"jest"
   },
   "dependencies": {
     "@google/genai": "^2.6.0",
