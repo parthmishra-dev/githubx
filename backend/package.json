@@ -8,7 +8,8 @@
   "scripts": {
     "dev": "node server.js start",
     "start": "node server.js start",
-    "server": "nodemon server.js start"
+    "server": "nodemon server.js start",
+    "test":"jest--runInBand"
   },
   "dependencies": {
     "@google/genai": "^2.6.0",
