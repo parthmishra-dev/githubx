@@ -112,3 +112,18 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for deployment guidance, including Docker-bas
 ## Author
 
 Parth Mishra — https://github.com/parthmishra-dev
+
+
+## Screenshots
+
+![GitHubX sign-in](docs/screenshots/Screenshot_2026-12-31_172449.png)
+
+![GitHubX screenshot 2](docs/screenshots/Screenshot_2026-12-31_172543.png)
+
+![GitHubX screenshot 3](docs/screenshots/Screenshot_2026-12-31_172633.png)
+
+![GitHubX screenshot 4](docs/screenshots/Screenshot_2026-12-31_172737.png)
+
+![GitHubX screenshot 5](docs/screenshots/Screenshot_2026-12-31_172804.png)
+
+![GitHubX screenshot 6](docs/screenshots/Screenshot_2026-12-31_172834.png)
