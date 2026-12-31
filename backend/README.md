@@ -1,6 +1,6 @@
-# GitHub Clone Backend
+# GitHubX Backend
 
-Backend API and CLI for the GitHub Clone project.
+Backend API for the GitHubX project.
 
 ## Scripts
 
